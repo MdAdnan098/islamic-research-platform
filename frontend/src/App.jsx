@@ -4,8 +4,6 @@ import { ThemeProvider } from "./context/ThemeContext.jsx";
 import { FontSizeProvider } from "./context/FontSizeContext.jsx";
 import { AppRouter } from "./app/router.jsx";
 import { ErrorBoundary } from "./components/ui/ErrorBoundary.jsx";
-import AppUpdateLoader from "./components/app/AppUpdateLoader.jsx";
-import PushLoader from "./components/push/PushLoader.jsx";
 
 export default function App() {
   return (
@@ -14,8 +12,6 @@ export default function App() {
         <FontSizeProvider>
           <BrowserRouter>
             <ErrorBoundary><AppRouter /></ErrorBoundary>
-            <AppUpdateLoader />
-            <PushLoader />
           </BrowserRouter>
         </FontSizeProvider>
       </I18nProvider>
